@@ -1,8 +1,8 @@
 # Empty Mug, 3 PM: One Text, 160 Characters
 
 [![make.fun competition](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
-[![rank](https://make.fun/badge/maulanaf85-hub/empty-mug-3pm-text-20261223/rank.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
-[![reward](https://make.fun/badge/maulanaf85-hub/empty-mug-3pm-text-20261223/reward.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
+[![rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/maulanaf85-hub/empty-mug-3pm-text-20261223/rank.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
+[![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/maulanaf85-hub/empty-mug-3pm-text-20261223/reward.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
 
 A small program that writes one text message — no more than 160 characters —
 as if an empty coffee mug on a desk were texting its owner at 3 PM to beg
